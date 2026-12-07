@@ -4,7 +4,7 @@
   "kind": "user",
   "seed": "391fa739169a92d2",
   "planted": "2024-11-28",
-  "last_grown": "2026-12-05",
+  "last_grown": "2026-12-06",
   "trunk": {
     "height": 11,
     "girth": 3,
@@ -52,7 +52,7 @@
       "side": "right",
       "length": 4,
       "pad": 3,
-      "commits_total": 36,
+      "commits_total": 39,
       "pruned": null
     }
   ],
@@ -96,15 +96,15 @@
   ],
   "vitals": {
     "phase": "growing",
-    "streak_days": 0,
-    "idle_days": 33,
-    "commits_total": 68,
+    "streak_days": 1,
+    "idle_days": 0,
+    "commits_total": 71,
     "stars_total": 3,
     "public_repos": 4,
     "activity_28d": {
       "R_kgDOTBAowA": 0,
       "R_kgDOU3eDcQ": 0,
-      "R_kgDOVBb4AA": 0
+      "R_kgDOVBb4AA": 3
     },
     "grew": {}
   }
